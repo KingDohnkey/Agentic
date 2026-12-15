@@ -1,0 +1,65 @@
+{
+  "app": "PixelNest",
+  "version": 2,
+  "project": {
+    "id": "pmxovy4lymz1je",
+    "name": "Agentic",
+    "icon": "controller",
+    "color": "#b79cf0",
+    "desc": "",
+    "notes": "",
+    "todos": [],
+    "sections": {
+      "characters": [
+        "Player",
+        "Enemies",
+        "NPCs"
+      ],
+      "items": [
+        "Weapons",
+        "Pickups",
+        "Inventory"
+      ],
+      "tiles": [
+        "Ground",
+        "Walls",
+        "Props"
+      ],
+      "backgrounds": [
+        "Levels",
+        "Menus"
+      ],
+      "ui": [
+        "Buttons",
+        "Panels",
+        "HUD"
+      ],
+      "effects": [
+        "Combat",
+        "Magic"
+      ],
+      "fonts": [
+        "Text",
+        "Titles"
+      ],
+      "sfx": [
+        "Player",
+        "Enemies",
+        "UI",
+        "World"
+      ],
+      "music": [
+        "Levels",
+        "Menus",
+        "Jingles"
+      ]
+    },
+    "created": 1797350275798,
+    "updated": 1797350294318,
+    "github": {
+      "owner": "KingDohnkey",
+      "repo": "Agentic",
+      "branch": "main"
+    }
+  }
+}
