@@ -5,5 +5,5 @@ when clicked {
 }
 
 every frame {
-  print(str(mouse_x) + " , " + str(mouse_y)
+  print(str(mouse_x) + " , " + str(mouse_y))
 }
