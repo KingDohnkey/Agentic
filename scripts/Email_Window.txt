@@ -1,0 +1,9 @@
+when clicked {
+  if mouse_x == 242 and mouse_y == 573 {
+    destroy()
+  }
+}
+
+every frame {
+  print(str(mouse_x) + " , " + str(mouse_y)
+}
