@@ -18,8 +18,8 @@ when clicked {
   if mouse_x >= 86 and mouse_y <= 578 {
     if mouse_x <= 238 and mouse_y >= 569 {
       held = true
-      grab_x = mouse_x
-      grab_y = mouse_y
+      grab_x = mouse_x - x
+      grab_y = mouse_y - y
     }
   }
 }
@@ -27,8 +27,8 @@ when clicked {
 every frame {
   if held == true {
     if mouse_down == true {
-      x = mouse_x
-      y = mouse_y
+      x = mouse_x - grab_x
+      y = mouse_y - grab_y
     } else {
       held = false
     }
