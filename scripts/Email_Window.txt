@@ -1,4 +1,6 @@
 var held = false
+var grab_x = 0
+var grab_y = 0
 
 when clicked {
   if mouse_x >= 238 and mouse_y <= 577 {
@@ -9,13 +11,26 @@ when clicked {
 }
 
 every frame {
-  print(str(mouse_x) + " , " + str(mouse_y))
+  print(str(held))
 }
 
 when clicked {
   if mouse_x >= 86 and mouse_y <= 578 {
-    if mouse_x < 238mouse_y >= 569 {
-      86 238
+    if mouse_x <= 238 and mouse_y >= 569 {
+      held = true
+      grab_x = mouse_x
+      grab_y = mouse_y
+    }
+  }
+}
+
+every frame {
+  if held == true {
+    if mouse_down == true {
+      x = mouse_x
+      y = mouse_y
+    } else {
+      held = false
     }
   }
 }
