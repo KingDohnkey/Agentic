@@ -1,3 +1,3 @@
 when clicked {
-  spawn(Email_Window, (screen_width - 160)/2, (screen_height - 100)/2)
+  spawn(Email_Window, x + 70, y + 25)
 }
