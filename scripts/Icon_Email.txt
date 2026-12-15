@@ -1,3 +1,7 @@
 when clicked {
   spawn(Email_Window, x, y)
 }
+
+every frame {
+  draw_rect(x, y, 100, 100, "#000000")
+}
