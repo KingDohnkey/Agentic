@@ -1,9 +1,21 @@
+var held = false
+
 when clicked {
-  if mouse_x == 242 and mouse_y == 573 {
-    destroy()
+  if mouse_x >= 238 and mouse_y <= 577 {
+    if mouse_x <= 246 and mouse_y >= 568 {
+      destroy()
+    }
   }
 }
 
 every frame {
   print(str(mouse_x) + " , " + str(mouse_y))
+}
+
+when clicked {
+  if mouse_x >= 86 and mouse_y <= 578 {
+    if mouse_x < 238mouse_y >= 569 {
+      86 238
+    }
+  }
 }
