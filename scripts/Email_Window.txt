@@ -27,7 +27,7 @@ when clicked {
 every frame {
   if held == true {
     if mouse_down == true {
-      x = mouse_x - 80
+      x = mouse_x
       y = mouse_y
     } else {
       held = false
