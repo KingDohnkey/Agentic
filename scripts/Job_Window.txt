@@ -2,6 +2,7 @@ var held = false
 var grab_x = 0
 var grab_y = 0
 var lit = 4
+var color = "#000000"
 
 when clicked {
 window_click(me)
@@ -12,9 +13,9 @@ window_drag(me)
 for row in 0 to 2 {
   for col in 0 to 2 {
     var n = row * 3 + col
-    draw_rect(x - camera_x + 50 + col * 25, y - camera_y + 15 + row * 25, 20, 20, "#000000")
+    draw_rect(x - camera_x + 50 + col * 25, y - camera_y + 15 + row * 25, 20, 20, color)
     if n == 4 {
-      
+      color = "#ffffff"
       }
     }
   }
