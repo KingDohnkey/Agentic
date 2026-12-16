@@ -15,7 +15,9 @@ for row in 0 to 2 {
     var n = row * 3 + col
     draw_rect(x - camera_x + 50 + col * 25, y - camera_y + 15 + row * 25, 20, 20, color)
     if n == 4 {
-      color = "#ffffff"
+      color = "#e85a6b"
+      } else {
+        color = "#000000"
       }
     }
   }
