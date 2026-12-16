@@ -12,3 +12,14 @@ global fn window_click(w) {
     }
   }
 }
+
+global fn window_drag(w) {
+    if w.held == true {
+    if mouse_down == true {
+      w.x = mouse_x - w.grab_x
+      w.y = mouse_y - w.grab_y
+    } else {
+      w.held = false
+    }
+  }
+}

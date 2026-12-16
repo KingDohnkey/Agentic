@@ -1,0 +1,11 @@
+var held = false
+var grab_x = 0
+var grab_y = 0
+
+when clicked {
+window_click(me)
+}
+
+every frame {
+window_drag(me)
+}
