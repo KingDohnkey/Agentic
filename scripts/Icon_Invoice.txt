@@ -1,3 +1,2 @@
 when clicked {
-  spawn(Job_Window, x + 70, y + 25)
 }
