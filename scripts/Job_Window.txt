@@ -4,6 +4,10 @@ var grab_y = 0
 var lit = 0
 var color = "#000000"
 
+when created {
+  lit = random_int(0,8)
+}
+
 when clicked {
 window_click(me)
 }
