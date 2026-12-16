@@ -8,10 +8,7 @@ when clicked {
       destroy()
     }
   }
-}
-
-every frame {
-  print(str(held))
+  print(x, y)
 }
 
 when clicked {
