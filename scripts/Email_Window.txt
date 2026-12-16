@@ -12,8 +12,8 @@ when clicked {
 }
 
 when clicked {
-  if mouse_x >= 86 and mouse_y <= 578 {
-    if mouse_x <= 238 and mouse_y >= 569 {
+  if mouse_x >= x and mouse_y <= y + 9 {
+    if mouse_x <= x + 152 and mouse_y >= y {
       held = true
       grab_x = mouse_x - x
       grab_y = mouse_y - y
