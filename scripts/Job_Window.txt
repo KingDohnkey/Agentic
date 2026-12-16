@@ -8,13 +8,9 @@ window_click(me)
 
 every frame {
 window_drag(me)
-draw_rect(x - camera_x + 50, y - camera_y + 15, 20, 20, "#000000")
-draw_rect(x - camera_x + 75, y - camera_y + 15, 20, 20, "#000000")
-draw_rect(x - camera_x + 100, y - camera_y + 15, 20, 20, "#000000")
-draw_rect(x - camera_x + 50, y - camera_y + 40, 20, 20, "#000000")
-draw_rect(x - camera_x + 75, y - camera_y + 40, 20, 20, "#000000")
-draw_rect(x - camera_x + 100, y - camera_y + 40, 20, 20, "#000000")
-draw_rect(x - camera_x + 50, y - camera_y + 65, 20, 20, "#000000")
-draw_rect(x - camera_x + 75, y - camera_y + 65, 20, 20, "#000000")
-draw_rect(x - camera_x + 100, y - camera_y + 65, 20, 20, "#000000")
+for row in 0 to 2 {
+  for col in 0 to 2 {
+    draw_rect(x - camera_x + 50 + col * 25, y - camera_y + 15 + row * 25, 20, 20, "#000000")
+    }
+  }
 }
