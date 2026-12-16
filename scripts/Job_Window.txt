@@ -4,6 +4,7 @@ var grab_y = 0
 
 when clicked {
 window_click(me)
+print(mouse_x +  ", " +mouse_y)
 }
 
 every frame {
