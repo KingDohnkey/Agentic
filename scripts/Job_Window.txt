@@ -26,3 +26,9 @@ for row in 0 to 2 {
     }
   }
 }
+
+when clicked {
+  if lit {
+    lit = random_int(0, 8)
+  }
+}
