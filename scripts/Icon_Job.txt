@@ -1,3 +1,4 @@
 when clicked {
   spawn(Job_Window)
+  print(mouse_x + " , " + mouse_y)
 }
